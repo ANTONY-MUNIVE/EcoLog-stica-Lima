@@ -12,12 +12,14 @@ Esta versión complementa la [línea base V_1_0_0](<02 Artefactos Jira V_1_0_0.m
 |---|---|---|---|---:|---:|
 | Sprint 1 - Base Operativa (4) | 11/09 al 02/10/2026 (fin reprogramado, ver V_1_0_1) | 08/10/2026 | 6 | 28 | 28 |
 | Sprint 2 - GestiónOrt y ExpV (37) | 08/10 al 23/10/2026 | 25/10/2026 | 5 | 27 | 27 |
-| Sprint 3 - Calidad y Seguridad (38) | 26/10 al 30/10/2026 | 03/11/2026 | 9 | 23 | 5 |
+| Sprint 3 - Calidad y Seguridad (38) | 26/10 al 30/10/2026 | 03/11/2026 | 9 | 23 (17 dentro del sprint, según el informe de velocidad; ECL-77 y ECL-78, 6 SP, se cerraron el 25/10, antes del inicio) | 5 |
 | Sprint 4 - Rutas y Cierre MVP (39) | 04/11 al 20/11/2026 | 25/11/2026 | 44 | 116 | 39 |
 | Sprint 5 - Cierre del proyecto (72) | 25/11 al 04/12/2026 | Activo al corte; se cierra después de la sustentación | 16 | 14 de 40 al 02/12 | 5 |
 | **Total** |  |  | **80** | **208** | **104 de 115** |
 
 Los elementos se cuentan en el último sprint donde estuvieron, sin subtareas. Por ejemplo, ECL-68 pasó del Sprint 3 al 4 y cuenta en el 4, y ECL-103 pasó del Sprint 4 al 5 y cuenta en el 5. Los SP del Sprint 5 suben cuando se integran los documentos de cierre (ECL-128 a ECL-136) y el video (ECL-135).
+
+Radiadores generados con los informes de Jira (burndown por sprint, burnup y velocidad): `python scripts/radiadores_jira.py` con [jira-informes.json](<../04 Cierre/datos/jira-informes.json>). Las imágenes quedan en `docs/04 Cierre/img/`.
 
 ## Línea base de 115 SP al cierre
 
