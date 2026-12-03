@@ -1,0 +1,26 @@
+integrante,rol,sprint,horas,animo
+Julio Naupari,Líder del proyecto,S1,3,4
+Julio Naupari,Líder del proyecto,S2,3,4
+Julio Naupari,Líder del proyecto,S3,3,3
+Julio Naupari,Líder del proyecto,S4,2,4
+Julio Naupari,Líder del proyecto,Cierre,2,4
+Frank Yupanqui,Analista de requisitos,S1,3,4
+Frank Yupanqui,Analista de requisitos,S2,3,4
+Frank Yupanqui,Analista de requisitos,S3,3,5
+Frank Yupanqui,Analista de requisitos,S4,2,4
+Frank Yupanqui,Analista de requisitos,Cierre,2,4
+Antony Munive,Desarrollador backend y optimización,S1,17,3
+Antony Munive,Desarrollador backend y optimización,S2,7,4
+Antony Munive,Desarrollador backend y optimización,S3,14,5
+Antony Munive,Desarrollador backend y optimización,S4,6,5
+Antony Munive,Desarrollador backend y optimización,Cierre,11,5
+José Delgadillo,Desarrollador frontend y aseguramiento de calidad,S1,100,5
+José Delgadillo,Desarrollador frontend y aseguramiento de calidad,S2,100,5
+José Delgadillo,Desarrollador frontend y aseguramiento de calidad,S3,50,5
+José Delgadillo,Desarrollador frontend y aseguramiento de calidad,S4,50,5
+José Delgadillo,Desarrollador frontend y aseguramiento de calidad,Cierre,50,5
+Giancarlo Soto,Diseñador UX/UI,S1,8,5
+Giancarlo Soto,Diseñador UX/UI,S2,8,5
+Giancarlo Soto,Diseñador UX/UI,S3,9,5
+Giancarlo Soto,Diseñador UX/UI,S4,9,5
+Giancarlo Soto,Diseñador UX/UI,Cierre,9,5
