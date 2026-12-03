@@ -42,7 +42,7 @@ no choquen entre sí).
 
 - [03 Reporte de Análisis de Valor Ganado - EVM](<docs/04 Cierre/03 Reporte de Análisis de Valor Ganado - EVM V_1_0_0.md>) — PV, EV y AC por sprint, SPI, CPI y los tres EAC ([ECL-130](https://continental-team-il84x39k.atlassian.net/browse/ECL-130)). Datos: [horas y ánimo](<docs/04 Cierre/datos/horas-y-animo.csv>) y [EVM por sprint](<docs/04 Cierre/datos/evm-por-sprint.csv>), generados con `python scripts/evm_cierre.py`.
 
-<!-- ECL-131 -->
+- [04 Tableros de Control - Híbridos](<docs/04 Cierre/04 Tableros de Control - Híbridos V_1_0_0.md>) — semáforo RAG, tendencias EVM, flujo acumulado de Jira, relación SPI/CPI y medidores ([ECL-131](https://continental-team-il84x39k.atlassian.net/browse/ECL-131)).
 
 <!-- ECL-132 -->
 
