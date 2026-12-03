@@ -38,7 +38,7 @@ no choquen entre sí).
 
 <!-- ECL-128 -->
 
-<!-- ECL-129 -->
+- [02 Reporte de Variación](<docs/04 Cierre/02 Reporte de Variación V_1_0_0.md>) — variación de cronograma, costo y calidad frente a la línea base, con causa raíz y respuesta ([ECL-129](https://continental-team-il84x39k.atlassian.net/browse/ECL-129)).
 
 - [03 Reporte de Análisis de Valor Ganado - EVM](<docs/04 Cierre/03 Reporte de Análisis de Valor Ganado - EVM V_1_0_0.md>) — PV, EV y AC por sprint, SPI, CPI y los tres EAC ([ECL-130](https://continental-team-il84x39k.atlassian.net/browse/ECL-130)). Datos: [horas y ánimo](<docs/04 Cierre/datos/horas-y-animo.csv>) y [EVM por sprint](<docs/04 Cierre/datos/evm-por-sprint.csv>), generados con `python scripts/evm_cierre.py`.
 
