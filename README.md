@@ -36,7 +36,7 @@ agrega cuando su documento se integra a `main`; cada PR reemplaza solo la línea
 de comentario con su ticket (separadas por una línea en blanco para que los PR
 no choquen entre sí).
 
-<!-- ECL-128 -->
+- [01 Reporte de Estado](<docs/04 Cierre/01 Reporte de Estado V_1_0_0.md>) — estado del sprint de cierre frente al Sprint 4: alcance, cronograma, costos, proyección y riesgos ([ECL-128](https://continental-team-il84x39k.atlassian.net/browse/ECL-128)).
 
 - [02 Reporte de Variación](<docs/04 Cierre/02 Reporte de Variación V_1_0_0.md>) — variación de cronograma, costo y calidad frente a la línea base, con causa raíz y respuesta ([ECL-129](https://continental-team-il84x39k.atlassian.net/browse/ECL-129)).
 
@@ -46,9 +46,9 @@ no choquen entre sí).
 
 <!-- ECL-132 -->
 
-<!-- ECL-133 -->
+- [06 Reporte Final del Proyecto](<docs/04 Cierre/06 Reporte Final del Proyecto V_1_0_0.md>) — alcance, calidad, cronograma por hito, costo final, riesgos e incidentes y cierre ([ECL-133](https://continental-team-il84x39k.atlassian.net/browse/ECL-133)).
 
-<!-- ECL-134 -->
+- [07 Reporte Final de Lecciones Aprendidas](<docs/04 Cierre/07 Reporte Final de Lecciones Aprendidas V_1_0_0.md>) — matriz de aprendizajes por categoría de gestión y conclusiones de la reunión de cierre del 27/11 ([ECL-134](https://continental-team-il84x39k.atlassian.net/browse/ECL-134)).
 
 Video del proyecto en [`docs/05 Video proyecto`](<docs/05 Video proyecto>):
 
@@ -255,7 +255,7 @@ y [políticas de ejecución de PowerShell](https://learn.microsoft.com/en-us/pow
 ## Fase 01: Inicio y línea base
 
 - [Selección del enfoque del proyecto V_1_0_0](<docs/01 Inicio/01. Selección del enfoque del proyecto V_1_0_0.md>)  
-- [Acta de constitución V_1_1_0](<docs/01 Inicio/02. Acta de constitución V_1_1_0.md>)
+- [Acta de constitución V_1_2_0](<docs/01 Inicio/02. Acta de constitución V_1_2_0.md>) · [versión anterior V_1_1_0](<docs/01 Inicio/02. Acta de constitución V_1_1_0.md>)
 - [Declaración de la visión V_1_0_0](<docs/01 Inicio/03. Declaración de la visión V_1_0_0.md>)
 - [Registro de supuestos y restricciones V_1_0_0](<docs/01 Inicio/04. Registro de supuestos y restricciones V_1_0_0.md>)
 - [Registro de interesados V_1_0_0](<docs/01 Inicio/05. Registro de interesados V_1_0_0.md>)
@@ -272,9 +272,8 @@ y [políticas de ejecución de PowerShell](https://learn.microsoft.com/en-us/pow
 ## Fase 02: Planificación del Proyecto
 
 - [01 Transformando a ágil V_1_0_0](<docs/02 Planificación/01 Transformando a ágil V_1_0_0.md>)
-- [02 Artefactos Jira V_1_0_0](<docs/02 Planificación/02 Artefactos Jira V_1_0_0.md>)
-- [03 Registro de riesgos V_1_0_0](<docs/02 Planificación/03 Registro de riesgos V_1_0_0.md>)
-- [02 Artefactos Jira V_1_0_1 — adenda operativa del Sprint 1](<docs/02 Planificación/02 Artefactos Jira V_1_0_1.md>)
+- [02 Artefactos Jira V_1_1_0 — cierre de sprints y del alcance](<docs/02 Planificación/02 Artefactos Jira V_1_1_0.md>) · [V_1_0_1 — adenda operativa del Sprint 1](<docs/02 Planificación/02 Artefactos Jira V_1_0_1.md>) · [línea base V_1_0_0](<docs/02 Planificación/02 Artefactos Jira V_1_0_0.md>)
+- [03 Registro de riesgos V_1_1_0](<docs/02 Planificación/03 Registro de riesgos V_1_1_0.md>) · [versión anterior V_1_0_0](<docs/02 Planificación/03 Registro de riesgos V_1_0_0.md>)
 - [04 Presupuesto del proyecto V_1_0_0](<docs/02 Planificación/04 Presupuesto del proyecto V_1_0_0.md>)
 
 ### Especificaciones BDD del Sprint 2
