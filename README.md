@@ -48,7 +48,7 @@ no choquen entre sí).
 
 <!-- ECL-133 -->
 
-<!-- ECL-134 -->
+- [07 Reporte Final de Lecciones Aprendidas](<docs/04 Cierre/07 Reporte Final de Lecciones Aprendidas V_1_0_0.md>) — matriz de aprendizajes por categoría de gestión y conclusiones de la reunión de cierre del 27/11 ([ECL-134](https://continental-team-il84x39k.atlassian.net/browse/ECL-134)).
 
 Video del proyecto en [`docs/05 Video proyecto`](<docs/05 Video proyecto>):
 
