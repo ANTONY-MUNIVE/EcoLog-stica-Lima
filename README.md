@@ -255,7 +255,7 @@ y [políticas de ejecución de PowerShell](https://learn.microsoft.com/en-us/pow
 ## Fase 01: Inicio y línea base
 
 - [Selección del enfoque del proyecto V_1_0_0](<docs/01 Inicio/01. Selección del enfoque del proyecto V_1_0_0.md>)  
-- [Acta de constitución V_1_1_0](<docs/01 Inicio/02. Acta de constitución V_1_1_0.md>)
+- [Acta de constitución V_1_2_0](<docs/01 Inicio/02. Acta de constitución V_1_2_0.md>) · [versión anterior V_1_1_0](<docs/01 Inicio/02. Acta de constitución V_1_1_0.md>)
 - [Declaración de la visión V_1_0_0](<docs/01 Inicio/03. Declaración de la visión V_1_0_0.md>)
 - [Registro de supuestos y restricciones V_1_0_0](<docs/01 Inicio/04. Registro de supuestos y restricciones V_1_0_0.md>)
 - [Registro de interesados V_1_0_0](<docs/01 Inicio/05. Registro de interesados V_1_0_0.md>)
@@ -272,9 +272,8 @@ y [políticas de ejecución de PowerShell](https://learn.microsoft.com/en-us/pow
 ## Fase 02: Planificación del Proyecto
 
 - [01 Transformando a ágil V_1_0_0](<docs/02 Planificación/01 Transformando a ágil V_1_0_0.md>)
-- [02 Artefactos Jira V_1_0_0](<docs/02 Planificación/02 Artefactos Jira V_1_0_0.md>)
-- [03 Registro de riesgos V_1_0_0](<docs/02 Planificación/03 Registro de riesgos V_1_0_0.md>)
-- [02 Artefactos Jira V_1_0_1 — adenda operativa del Sprint 1](<docs/02 Planificación/02 Artefactos Jira V_1_0_1.md>)
+- [02 Artefactos Jira V_1_1_0 — cierre de sprints y del alcance](<docs/02 Planificación/02 Artefactos Jira V_1_1_0.md>) · [V_1_0_1 — adenda operativa del Sprint 1](<docs/02 Planificación/02 Artefactos Jira V_1_0_1.md>) · [línea base V_1_0_0](<docs/02 Planificación/02 Artefactos Jira V_1_0_0.md>)
+- [03 Registro de riesgos V_1_1_0](<docs/02 Planificación/03 Registro de riesgos V_1_1_0.md>) · [versión anterior V_1_0_0](<docs/02 Planificación/03 Registro de riesgos V_1_0_0.md>)
 - [04 Presupuesto del proyecto V_1_0_0](<docs/02 Planificación/04 Presupuesto del proyecto V_1_0_0.md>)
 
 ### Especificaciones BDD del Sprint 2
