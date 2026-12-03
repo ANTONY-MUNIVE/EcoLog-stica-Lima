@@ -33,14 +33,21 @@ Sustentación final: viernes 04/12/2026, 14:20 (G5117). Aplicación en producci�
 
 Documentos de cierre en [`docs/04 Cierre`](<docs/04 Cierre>). Cada enlace se
 agrega cuando su documento se integra a `main`; cada PR reemplaza solo la línea
-de comentario con su ticket.
+de comentario con su ticket (separadas por una línea en blanco para que los PR
+no choquen entre sí).
 
 <!-- ECL-128 -->
+
 <!-- ECL-129 -->
-<!-- ECL-130 -->
+
+- [03 Reporte de Análisis de Valor Ganado - EVM](<docs/04 Cierre/03 Reporte de Análisis de Valor Ganado - EVM V_1_0_0.md>) — PV, EV y AC por sprint, SPI, CPI y los tres EAC ([ECL-130](https://continental-team-il84x39k.atlassian.net/browse/ECL-130)). Datos: [horas y ánimo](<docs/04 Cierre/datos/horas-y-animo.csv>) y [EVM por sprint](<docs/04 Cierre/datos/evm-por-sprint.csv>), generados con `python scripts/evm_cierre.py`.
+
 <!-- ECL-131 -->
+
 <!-- ECL-132 -->
+
 <!-- ECL-133 -->
+
 <!-- ECL-134 -->
 
 Video del proyecto en [`docs/05 Video proyecto`](<docs/05 Video proyecto>):
