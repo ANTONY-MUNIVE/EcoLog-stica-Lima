@@ -46,7 +46,7 @@ no choquen entre sí).
 
 <!-- ECL-132 -->
 
-<!-- ECL-133 -->
+- [06 Reporte Final del Proyecto](<docs/04 Cierre/06 Reporte Final del Proyecto V_1_0_0.md>) — alcance, calidad, cronograma por hito, costo final, riesgos e incidentes y cierre ([ECL-133](https://continental-team-il84x39k.atlassian.net/browse/ECL-133)).
 
 - [07 Reporte Final de Lecciones Aprendidas](<docs/04 Cierre/07 Reporte Final de Lecciones Aprendidas V_1_0_0.md>) — matriz de aprendizajes por categoría de gestión y conclusiones de la reunión de cierre del 27/11 ([ECL-134](https://continental-team-il84x39k.atlassian.net/browse/ECL-134)).
 
