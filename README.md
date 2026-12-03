@@ -44,7 +44,7 @@ no choquen entre sí).
 
 - [04 Tableros de Control - Híbridos](<docs/04 Cierre/04 Tableros de Control - Híbridos V_1_0_0.md>) — semáforo RAG, tendencias EVM, flujo acumulado de Jira, relación SPI/CPI y medidores ([ECL-131](https://continental-team-il84x39k.atlassian.net/browse/ECL-131)).
 
-<!-- ECL-132 -->
+- [05 Radiadores de Información](<docs/04 Cierre/05 Radiadores de Información V_1_0_0.md>) — burndown, velocidad, burnup, tablero, ánimo y retrospectivas con sus fuentes ([ECL-132](https://continental-team-il84x39k.atlassian.net/browse/ECL-132)).
 
 - [06 Reporte Final del Proyecto](<docs/04 Cierre/06 Reporte Final del Proyecto V_1_0_0.md>) — alcance, calidad, cronograma por hito, costo final, riesgos e incidentes y cierre ([ECL-133](https://continental-team-il84x39k.atlassian.net/browse/ECL-133)).
 
