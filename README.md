@@ -36,7 +36,7 @@ agrega cuando su documento se integra a `main`; cada PR reemplaza solo la línea
 de comentario con su ticket (separadas por una línea en blanco para que los PR
 no choquen entre sí).
 
-<!-- ECL-128 -->
+- [01 Reporte de Estado](<docs/04 Cierre/01 Reporte de Estado V_1_0_0.md>) — estado del sprint de cierre frente al Sprint 4: alcance, cronograma, costos, proyección y riesgos ([ECL-128](https://continental-team-il84x39k.atlassian.net/browse/ECL-128)).
 
 - [02 Reporte de Variación](<docs/04 Cierre/02 Reporte de Variación V_1_0_0.md>) — variación de cronograma, costo y calidad frente a la línea base, con causa raíz y respuesta ([ECL-129](https://continental-team-il84x39k.atlassian.net/browse/ECL-129)).
 
