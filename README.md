@@ -52,7 +52,7 @@ no choquen entre sí).
 
 Video del proyecto en [`docs/05 Video proyecto`](<docs/05 Video proyecto>):
 
-<!-- ECL-135 video -->
+- [Video del proyecto (MP4)](<docs/05 Video proyecto/Video Proyectos 2.mp4>) — presentación final ([ECL-135](https://continental-team-il84x39k.atlassian.net/browse/ECL-135)).
 
 Despliegue en producción:
 
